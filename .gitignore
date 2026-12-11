@@ -1,0 +1,9 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.py[cod]
+*.tmp
+/cifar10-classification/data/
+/rag-document-search/data/
