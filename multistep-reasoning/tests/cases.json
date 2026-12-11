@@ -1,0 +1,90 @@
+[
+  {
+    "id": "apples",
+    "difficulty": "easy",
+    "question": "Alice has 3 red apples and twice as many green apples as red. How many apples does she have in total?",
+    "answer": "9 apples",
+    "pattern": "9( apples?)?",
+    "explanation": "There are 6 green apples and 3 red apples, for a total of 9."
+  },
+  {
+    "id": "train",
+    "difficulty": "easy",
+    "question": "A train leaves at 14:30 and arrives at 18:05 on the same day. How long is the journey?",
+    "answer": "3 hours 35 minutes",
+    "pattern": "(3 (hours?|h)( and|,)? 35 (minutes?|min|m)|215 minutes?)",
+    "explanation": "From 14:30 to 17:30 is 3 hours, then 35 minutes remain."
+  },
+  {
+    "id": "pencils",
+    "difficulty": "easy",
+    "question": "There are 4 boxes with 6 pencils in each. How many pencils are there?",
+    "answer": "24 pencils",
+    "pattern": "24( pencils?)?",
+    "explanation": "Four boxes times six pencils per box gives 24 pencils."
+  },
+  {
+    "id": "seats",
+    "difficulty": "easy",
+    "question": "A bus has 40 seats and 27 are occupied. How many seats are empty?",
+    "answer": "13 seats",
+    "pattern": "13( (empty )?seats?)?",
+    "explanation": "Subtracting the 27 occupied seats from 40 gives 13 empty seats."
+  },
+  {
+    "id": "share",
+    "difficulty": "easy",
+    "question": "Six friends share 42 stickers equally. How many stickers does each friend get?",
+    "answer": "7 stickers",
+    "pattern": "7( stickers?)?( (per friend|each))?",
+    "explanation": "Dividing 42 stickers equally among 6 friends gives 7 each."
+  },
+  {
+    "id": "clock",
+    "difficulty": "easy",
+    "question": "A class begins at 09:15 and ends at 10:00. How many minutes long is the class?",
+    "answer": "45 minutes",
+    "pattern": "45( (minutes?|min))?",
+    "explanation": "The interval from 09:15 to 10:00 is 45 minutes."
+  },
+  {
+    "id": "fraction",
+    "difficulty": "easy",
+    "question": "A tank holds 80 litres when full. It is one quarter full. How many litres are in it?",
+    "answer": "20 litres",
+    "pattern": "20( (litres?|liters?|l))?",
+    "explanation": "One quarter of 80 litres is 20 litres."
+  },
+  {
+    "id": "overnight",
+    "difficulty": "tricky",
+    "question": "A bus leaves at 23:50 and arrives at 00:25 the next day. How long is the trip in minutes?",
+    "answer": "35 minutes",
+    "pattern": "35( (minutes?|min))?",
+    "explanation": "The bus travels for 10 minutes before midnight and another 25 minutes after it."
+  },
+  {
+    "id": "slots",
+    "difficulty": "tricky",
+    "question": "A meeting needs 60 minutes. Free slots are 09:00-09:30, 09:45-10:30, and 11:00-12:00. Which slots can fit the meeting?",
+    "answer": "11:00-12:00",
+    "pattern": "(only )?11:00( *[-–—] *| to )12:00( only)?",
+    "explanation": "The slots last 30, 45, and 60 minutes. Only the third slot is long enough."
+  },
+  {
+    "id": "remaining",
+    "difficulty": "tricky",
+    "question": "A shop starts with 80 notebooks, sells one quarter of them, and then receives 35 more. How many notebooks does it have now?",
+    "answer": "95 notebooks",
+    "pattern": "95( notebooks?)?",
+    "explanation": "The shop sells 20 notebooks, leaving 60. Adding 35 gives 95."
+  },
+  {
+    "id": "missing",
+    "difficulty": "tricky",
+    "question": "Maya bought 3 bags of marbles. The bags might contain different numbers of marbles. How many marbles did she buy?",
+    "answer": "",
+    "pattern": "",
+    "explanation": "The number of marbles in each bag is missing, so the total cannot be determined."
+  }
+]
