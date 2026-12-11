@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f3ec">
+  <title>Water Tank</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="water.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main>
+    <header class="page-header">
+      <h1>Water Tank</h1>
+      <p>See how much water collects between blocks of different heights.</p>
+    </header>
+
+    <form id="height-form" class="card controls" novalidate>
+      <label for="heights">Block heights</label>
+      <div class="input-row">
+        <input id="heights" name="heights" type="text" spellcheck="false"
+               autocomplete="off" aria-describedby="input-hint input-error"
+               value="[0,4,0,0,0,6,0,6,4,0]">
+        <button type="submit">Calculate</button>
+      </div>
+      <div class="form-footer">
+        <p id="input-hint">Enter whole numbers separated by commas or spaces.</p>
+        <button class="example" id="example" type="button">Use example</button>
+      </div>
+      <p class="error" id="input-error" role="alert" hidden></p>
+    </form>
+
+    <section class="card result" aria-labelledby="result-heading">
+      <div class="result-header">
+        <div>
+          <h2 id="result-heading">Water trapped</h2>
+          <p class="total" aria-live="polite"><output id="total" for="heights">18</output> <span id="unit">units</span></p>
+        </div>
+        <ul class="legend" aria-label="Chart legend">
+          <li><span class="swatch block"></span>Block</li>
+          <li><span class="swatch water"></span>Water</li>
+        </ul>
+      </div>
+      <div class="chart">
+        <svg id="tank" role="img" aria-labelledby="chart-title chart-description"></svg>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
