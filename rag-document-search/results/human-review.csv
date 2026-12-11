@@ -1,0 +1,13 @@
+bill_id,groundedness,coverage,clarity,notes
+0,2,1,2,AI-assisted review: [2594] supports the monitoring network. The target bill's proposal to fund long-term monitoring was missing from the excerpts.
+1,1,2,1,AI-assisted review: The calculation matches [1]. Agriculture and Interior calculate it jointly. The answer is 138 words.
+2,2,2,1,AI-assisted review: [2] supports the proposal and wartime context. The answer is slightly below the 90-word minimum.
+3,1,1,1,"AI-assisted review: [3] supports the partnership election. The opening yes implies a phaseout, but the excerpt does not establish a general phaseout or its dates. The answer is short."
+4,1,1,2,"AI-assisted review: Captures the safe harbor but omits the effective-registration and substantially-continuous-distribution conditions in [4], overstating its scope."
+5,1,1,2,"AI-assisted review: [5] assigns reporting to dispensers, with the 24 hours measured from dispensing. The answer leaves out the recurring prescriber requirement and mixes grant conditions with the separate sharing rule."
+6,0,2,2,"AI-assisted review: Site selection, capacity, and deadlines match [6]. The emergency-sale procedure cited from [257] belongs to a different proposal."
+7,0,0,1,AI-assisted review: The answer denies evidence that [7] provides through scholarship eligibility for disabled officers and their families. It is below the requested length.
+8,2,0,1,AI-assisted review: Correctly flags missing evidence and distinguishes the employee credit in [2866]. The target student-focused tax credit was not retrieved. The answer is short.
+9,0,1,2,AI-assisted review: [9] makes remote ordering and qualifying delivery alternative conditions. The answer joins them and makes a broader claim about customs treatment.
+10,0,1,2,"AI-assisted review: Combines separate proposals. [1541] assigns 30 percent to the state, and the 50-mile petition rule appears in [2516], not in cited bill [10]."
+11,2,2,1,"AI-assisted review: [11] supports advance notice, public comment, and inclusion of findings in the report. The final sentence is filler and the answer is 89 words."

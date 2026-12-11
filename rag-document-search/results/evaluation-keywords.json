@@ -1,0 +1,108 @@
+{
+  "scores": {
+    "bm25": {
+      "recall@1": 0.5833333333333334,
+      "recall@5": 0.8333333333333334,
+      "mrr@5": 0.6875
+    },
+    "mean_search_seconds": 0.08433696674183011
+  },
+  "queries": [
+    {
+      "target": 0,
+      "query": "What changes were proposed for long-term monitoring of the Upper Mississippi River?",
+      "ranks": {
+        "bm25": null
+      },
+      "search_seconds": 0.15604109968990088
+    },
+    {
+      "target": 1,
+      "query": "How would charges for livestock grazing on federal land be calculated?",
+      "ranks": {
+        "bm25": 1
+      },
+      "search_seconds": 0.07377890031784773
+    },
+    {
+      "target": 2,
+      "query": "Which proposal would award a congressional medal to civilian sailors who served during the Second World War?",
+      "ranks": {
+        "bm25": 2
+      },
+      "search_seconds": 0.09466479998081923
+    },
+    {
+      "target": 3,
+      "query": "Was there a proposal to phase out S corporations and let closely held companies elect partnership taxation?",
+      "ranks": {
+        "bm25": 1
+      },
+      "search_seconds": 0.08700950024649501
+    },
+    {
+      "target": 4,
+      "query": "What safe harbor would let brokers distribute research reports about securities?",
+      "ranks": {
+        "bm25": 1
+      },
+      "search_seconds": 0.041902400087565184
+    },
+    {
+      "target": 5,
+      "query": "What requirements would states have to meet to keep federal grants for tracking prescriptions for controlled drugs?",
+      "ranks": {
+        "bm25": 4
+      },
+      "search_seconds": 0.08216059999540448
+    },
+    {
+      "target": 6,
+      "query": "How would the Department of Energy build regional emergency stockpiles of gasoline and jet fuel?",
+      "ranks": {
+        "bm25": 1
+      },
+      "search_seconds": 0.08776819985359907
+    },
+    {
+      "target": 7,
+      "query": "Which bill would extend educational benefits to permanently disabled public safety officers and their families?",
+      "ranks": {
+        "bm25": 1
+      },
+      "search_seconds": 0.08379850024357438
+    },
+    {
+      "target": 8,
+      "query": "What tax credit was proposed for businesses that help students learn about personal finance?",
+      "ranks": {
+        "bm25": null
+      },
+      "search_seconds": 0.06772129982709885
+    },
+    {
+      "target": 9,
+      "query": "How would federal law treat cigarettes ordered by mail, telephone, or over the Internet?",
+      "ranks": {
+        "bm25": 1
+      },
+      "search_seconds": 0.08096510032191873
+    },
+    {
+      "target": 10,
+      "query": "How would coastal states share offshore leasing revenue under the proposed changes?",
+      "ranks": {
+        "bm25": 2
+      },
+      "search_seconds": 0.06952300015836954
+    },
+    {
+      "target": 11,
+      "query": "What notice would agencies have to give before reviewing federal programs for people with developmental disabilities?",
+      "ranks": {
+        "bm25": 1
+      },
+      "search_seconds": 0.08671020017936826
+    }
+  ]
+}
